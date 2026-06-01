@@ -1,0 +1,186 @@
+@charset "UTF-8";
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+  font-family: "Nanum Myeongjo", serif;
+}
+
+.layout { display: grid;
+  grid-template-columns: 1fr 1fr 250px ;
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100vh; 
+  grid-template-areas:
+  "hd hd hd"
+  "nav nav nav"
+  "mn mn sd"
+  "ft ft ft";
+}
+
+
+.hd { grid-area: hd;
+  position: sticky ;
+  top:0 ;
+  color: white;
+  padding: 20px ;
+  z-index: 10 ;
+  background-image: url('헤더.jpeg'); 
+  background-size: cover ;      
+  background-position: center; 
+}
+
+.logo {
+    font-family: "Noto Serif JP", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 35px;
+    font-weight: bold ;
+    text-transform: uppercase;
+    text-decoration: underline #99cabe ;
+}
+
+.sub-text {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: normal;
+  text-transform: none;
+  text-decoration: none;
+  margin-top: 5px;
+  color: #edf2f9;
+  
+}
+
+.nav{ grid-area: nav;
+  background: #506d5a;
+  padding: 10px; }
+
+
+.nav a{ color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  text-decoration: none;
+  margin: 0 15px;
+  transition:0.3s
+}
+
+.nav a:hover { color: rgb(160, 160, 160) ;
+  text-decoration: underline rgb(160, 160, 160); }
+
+.sd { grid-area: sd;
+  font-family: "Montserrat", sans-serif;
+  background-color :#eff1e6;
+  padding:20px;
+}
+.sd p{
+  font-family: "Nanum Myeongjo", serif;
+  font-size: 13px ;
+  line-height:1.8;
+  
+}
+
+.sd h3, .works h2 {
+  margin-bottom: 20px;
+}
+
+.sd p,
+.works p {
+  line-height: 1.8;
+}
+
+.mn{
+  grid-area: mn;
+  min-width:0;
+  background:white;
+  padding:20px;
+}
+
+.works h2 { 
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold ;
+  text-decoration: overline #274a2a ;
+}
+
+.works p {
+  text-indent: 2em;
+  font-size: 15px ;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:16px;
+  margin:20px 0;
+}
+
+
+.stat-box { display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  min-width:0;
+  padding:16px;
+  background:#e1f3df;
+  border:1px solid #ddd;
+}
+
+.stat-box h3{
+  font-size:24px;
+}
+
+.stat-box p{
+  font-family: "Montserrat", sans-serif;
+  font-size:12px;
+}
+
+.cards{
+display:grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap:16px;
+margin-top:20px;  
+}
+
+
+.card {
+  display: flex; 
+  height: 220px ;
+  background-size:cover ;
+  background-position:center;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-family: "Noto Sans Mono", monospace;
+  padding:16px;
+  font-size:15px;     
+  border-radius: 10px;  
+  transition:0.3s      
+}
+.c1 { background-image: url('카드5.jpg'); }
+.c2 { background-image: url('카드3.jpg'); }
+.c3 { background-image: url('카드8.jpg'); }
+.c4 { background-image: url('카드4.jpg'); }
+.c5 { background-image: url('카드1.jpg'); }
+.c6 { background-image: url('카드2.jpg'); }
+.c7 { background-image: url('카드7.jpg'); }
+.c8 { background-image: url('카드6.jpg'); }
+
+
+.card:hover { transform: translateY(-5px);
+ box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+.ft { grid-area: ft;
+  font-family: "Montserrat", sans-serif;
+  background:#2b3b30;
+  color:white;
+  bottom: 0 ;
+  padding:12px; }
